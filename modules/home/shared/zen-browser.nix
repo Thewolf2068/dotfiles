@@ -2,6 +2,8 @@
 
 let
   firefox-addons = inputs.firefox-addons.packages.${pkgs.stdenv.hostPlatform.system};
+  unfreeStdenv = pkgs.stdenv.override { config.allowUnfree = true; };
+  allowUnfree = addon: addon.override { stdenv = unfreeStdenv; };
 in
 {
   imports = [ inputs.zen-browser.homeModules.beta ];
@@ -35,10 +37,8 @@ in
       };
 
       extensions = {
-        packages = with firefox-addons; [
+        packages = (with firefox-addons; [
           ublock-origin
-          onepassword-password-manager
-          imagus
           return-youtube-dislikes
           vimium
           stylus
@@ -47,8 +47,11 @@ in
           sponsorblock
           greasemonkey
           seventv
-          betterttv
           indie-wiki-buddy
+        ]) ++ [
+            # (allowUnfree firefox-addons.onepassword-password-manager)
+            # (allowUnfree firefox-addons.imagus)
+            # (allowUnfree firefox-addons.betterttv)
         ];
       };
     };

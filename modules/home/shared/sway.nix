@@ -24,6 +24,7 @@ in
 {
   wayland.windowManager.sway = {
     enable = true;
+    package = pkgs.swayfx;
     wrapperFeatures.gtk = true; # Fixes common issues with GTK 3 apps
     checkConfig = false;
 

@@ -36,6 +36,8 @@
     fladder
     devenv
     nautilus
+    filezilla
+    mame-tools
 
     igir # Rom library manager
     qbittorrent
@@ -48,7 +50,7 @@
     heroic
     prismlauncher
     limo
-    deadlock-mod-manager
+    # deadlock-mod-manager
     faugus-launcher
     sgdboop
     osu-lazer-bin
@@ -63,6 +65,13 @@
     argocd
     velero
   ];
+
+  programs = {
+    direnv = {
+      enable = true;
+      nix-direnv.enable = true;
+    };
+  };
 
   home.sessionVariables = {
     EDITOR = "nvim";
