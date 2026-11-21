@@ -38,7 +38,8 @@
     nautilus
     filezilla
     mame-tools
-
+    ncdu
+    deadlock-mod-manager
     igir # Rom library manager
     qbittorrent
 
