@@ -15,7 +15,7 @@
       ../../modules/system/virtualization.nix
       ../../modules/system/amd.nix
       ../../modules/system/ollama.nix
-      ../../modules/sytstem/appimage.nix
+      ../../modules/system/appimage.nix
   ];
 
   hardware.bluetooth = {
