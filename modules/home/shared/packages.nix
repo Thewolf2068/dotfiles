@@ -42,6 +42,8 @@
     deadlock-mod-manager
     igir # Rom library manager
     qbittorrent
+    gearlever
+    sqlitebrowser
 
     # Gaming
     supertuxkart

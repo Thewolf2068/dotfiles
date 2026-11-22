@@ -16,6 +16,7 @@
       "vi" = "nvim";
       "cat" = "bat";
       "rebuild" = "sudo nixos-rebuild switch --flake ~/dotfiles";
+      "gr" = "cd \"$(git rev-parse --show-toplevel)\"";
     };
     initContent = ''
       fastfetch
