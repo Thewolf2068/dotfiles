@@ -11,5 +11,6 @@
     dina-font
     proggyfonts
     nerd-fonts.jetbrains-mono
+    helvetica-neue-lt-std
   ];
 }

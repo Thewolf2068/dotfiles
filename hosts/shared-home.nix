@@ -28,5 +28,6 @@
     ../modules/home/shared/zellij.nix
     ../modules/home/shared/emacs.nix
     ../modules/home/shared/umbriel.nix
+    ../modules/home/shared/craftapps.nix
   ];
 }

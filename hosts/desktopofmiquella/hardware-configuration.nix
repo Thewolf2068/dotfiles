@@ -45,6 +45,11 @@
     { device = "/dev/disk/by-uuid/7fdce4a0-13fa-4eaf-b49c-78b5e214a92b";
       fsType = "btrfs";
     };
+  fileSystems."/mnt/HDD" = {
+    device = "/dev/disk/by-uuid/543c6f28-a90a-4383-b336-6218ba6060ad";
+    fsType = "btrfs";
+    options = [ "compress=zstd" "noatime" "nofail" ];
+  };
 
   swapDevices =
     [ { device = "/dev/disk/by-uuid/e6a7a40c-0df1-43d0-aefa-8baba168590e"; }

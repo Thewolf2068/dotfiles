@@ -219,6 +219,11 @@ in
           python = { enable = true; lsp.enable = true; };
           java   = { enable = true; lsp.enable = true; };
           clang = { enable = true; lsp.enable = true; };
+          markdown = { 
+            enable = true;
+            extensions.render-markdown-nvim.enable = true;
+            lsp.enable = true;
+          };
         };
 
         # ──────────────────────────────────────────────

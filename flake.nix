@@ -50,9 +50,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nix-craftapps = {
+      url = "github:olafkfreund/nix-craftapps";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
-  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, ... }@inputs:
     let
       # configuration.nix and home.nix paths under ./hosts/<hostname>/)
       mkHost = hostname:
@@ -76,6 +81,7 @@
                   catppuccin.homeModules.catppuccin
                   inputs.spicetify-nix.homeManagerModules.default
                   inputs.nvf.homeManagerModules.default
+                  inputs.nix-craftapps.homeManagerModules.default
                 ];
               };
             }
