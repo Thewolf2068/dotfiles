@@ -169,7 +169,7 @@ in
         };
 
         "HEADLESS-1" = {
-          mode = "2560x1440@144Hz";
+          mode = "1920x1200@144Hz";
           bg = "${./images/wallpapers/special/ranni.png} fill";
           pos = "0 1000000" ;
           disable = "";

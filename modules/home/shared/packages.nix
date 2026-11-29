@@ -39,7 +39,6 @@
     filezilla
     mame-tools
     ncdu
-    deadlock-mod-manager
     igir # Rom library manager
     qbittorrent
     gearlever
@@ -53,7 +52,7 @@
     heroic
     prismlauncher
     limo
-    # deadlock-mod-manager
+    grimoire-deadlock
     faugus-launcher
     sgdboop
     osu-lazer-bin
