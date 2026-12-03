@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ ... }:
 {
   home.username = "malenia";
   home.homeDirectory = "/home/malenia";
@@ -29,5 +29,6 @@
     ../modules/home/shared/emacs.nix
     ../modules/home/shared/umbriel.nix
     ../modules/home/shared/craftapps.nix
+    ../modules/home/shared/flatpak.nix
   ];
 }

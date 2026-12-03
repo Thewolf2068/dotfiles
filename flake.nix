@@ -55,11 +55,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nix-flatpak.url = "github:gmodena/nix-flatpak/";
   };
 
-  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, nix-flatpak, ... }@inputs:
     let
-      # configuration.nix and home.nix paths under ./hosts/<hostname>/)
       mkHost = hostname:
         nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";

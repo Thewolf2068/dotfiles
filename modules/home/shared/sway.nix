@@ -34,7 +34,7 @@ in
       blur_radius 7
       blur_passes 2
       corner_radius 12
-      # animation_duration_ms 200
+      animation_duration_ms 200
     '';
 
     config = rec {
