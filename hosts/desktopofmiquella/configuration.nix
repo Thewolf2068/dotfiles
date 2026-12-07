@@ -16,13 +16,9 @@
       ../../modules/system/amd.nix
       ../../modules/system/ollama.nix
       ../../modules/system/appimage.nix
+      ../../modules/system/cachyos-eac.nix
   ];
 
-  boot = {
-    loader.systemd-boot.enable = true;
-    loader.efi.canTouchEfiVariables = true;
-    kernelPackages = pkgs.linuxPackages_latest;
-  };
 
 
 

@@ -43,6 +43,7 @@
     qbittorrent
     gearlever
     sqlitebrowser
+    sbctl
 
     # Gaming
     supertuxkart
@@ -50,6 +51,7 @@
     protonplus
     lutris
     heroic
+    epic-games-launcher
     prismlauncher
     limo
     grimoire-deadlock

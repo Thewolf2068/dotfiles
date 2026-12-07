@@ -56,9 +56,11 @@
     };
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/";
+
+    cachyos.url = "github:xddxdd/nix-cachyos-kernel";
   };
 
-  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, nix-flatpak, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, nix-flatpak, cachyos, ... }@inputs:
     let
       mkHost = hostname:
         nixpkgs.lib.nixosSystem {
@@ -69,7 +71,12 @@
             catppuccin.nixosModules.catppuccin
             home-manager.nixosModules.home-manager
             jovian.nixosModules.default
+            cachyos.nixosModules.cachyos-eac
+            cachyos.nixosModules.epic-eac
             {
+              nixpkgs.overlays = [
+                cachyos.overlays.pinned
+              ];
               nixpkgs.config.allowUnfree = true;
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
