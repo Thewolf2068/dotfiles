@@ -9,8 +9,11 @@
   security.pam.services.sddm.enableGnomeKeyring = true;
   security.polkit.enable = true;
 
-  programs.sway.enable = true;
-  programs.umbriel.enable = true;
+  programs = {
+    sway.enable = true;
+    umbriel.enable = true;
+    hyprland.enable = true;
+  };
 
 
 
