@@ -44,6 +44,12 @@
     gearlever
     sqlitebrowser
     sbctl
+    dig
+    ariang
+    peazip
+    rsync
+    rclone
+    anydesk
 
     # Gaming
     supertuxkart

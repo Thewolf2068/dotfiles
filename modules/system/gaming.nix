@@ -41,6 +41,7 @@ in
     enable = true;
     gamescopeSession.enable = true;
     protontricks.enable = true;
+    localNetworkGameTransfers.openFirewall = true;
   };
   programs.gamemode.enable = true;
   programs.gamescope.enable = true;
