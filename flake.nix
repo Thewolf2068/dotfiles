@@ -2,17 +2,18 @@
   description = "My Main NixOS flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     home-manager = {
-      url = "github:nix-community/home-manager";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
       catppuccin.url = "github:catppuccin/nix";
 
     zen-browser = {
-      url = "github:0xc000022070/zen-browser-flake"; inputs = {
+      url = "github:0xc000022070/zen-browser-flake"; 
+      inputs = {
         nixpkgs.follows = "nixpkgs";
         home-manager.follows = "home-manager";
       };
@@ -39,11 +40,6 @@
     };
 
 
-    # Decky/Steam deck
-    jovian = {
-      url = "github:Jovian-Experiments/Jovian-NixOS";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     nix-craftapps = {
       url = "github:olafkfreund/nix-craftapps";
@@ -56,7 +52,7 @@
     deadlock-api-ingest.url = "github:deadlock-api/deadlock-api-ingest";
   };
 
-  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, nix-flatpak, cachyos, deadlock-api-ingest, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, nix-craftapps, nix-flatpak, cachyos, deadlock-api-ingest, ... }@inputs:
     let
       mkHost = hostname:
         nixpkgs.lib.nixosSystem {
@@ -66,7 +62,6 @@
             ./hosts/${hostname}/configuration.nix
             catppuccin.nixosModules.catppuccin
             home-manager.nixosModules.home-manager
-            jovian.nixosModules.default
             cachyos.nixosModules.cachyos-eac
             cachyos.nixosModules.epic-eac
             deadlock-api-ingest.nixosModules.default
