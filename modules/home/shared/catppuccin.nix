@@ -2,7 +2,6 @@
 
 {
   catppuccin = {
-    cache.enable = true;
     enable = true;
     autoEnable = true;
     flavor = "mocha";

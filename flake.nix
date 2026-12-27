@@ -61,6 +61,13 @@
           modules = [
             ./hosts/${hostname}/configuration.nix
             catppuccin.nixosModules.catppuccin
+            {
+              catppuccin = {
+                enable = true;
+                autoEnable = false;
+                cache.enable = true;
+              };
+            }
             home-manager.nixosModules.home-manager
             cachyos.nixosModules.cachyos-eac
             cachyos.nixosModules.epic-eac
@@ -79,7 +86,7 @@
                   ./hosts/shared-home.nix
                   catppuccin.homeModules.catppuccin
                   inputs.spicetify-nix.homeManagerModules.default
-                  inputs.nvf.homeManagerModules.default
+                  inputs.nvf.homeModules.default
                   inputs.nix-craftapps.homeManagerModules.default
                 ];
               };
