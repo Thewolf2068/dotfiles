@@ -1,6 +1,5 @@
 { inputs, pkgs, ... }:
 {
-  imports = [ inputs.umbriel.nixosModules.default ];
 
   environment.pathsToLink = [ "/libexec" ];
   services.xserver.enable = true;
@@ -11,7 +10,6 @@
 
   programs = {
     sway.enable = true;
-    umbriel.enable = true;
     hyprland.enable = true;
   };
 

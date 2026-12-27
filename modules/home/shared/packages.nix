@@ -50,6 +50,7 @@
     rsync
     rclone
     anydesk
+    calibre
 
     # Gaming
     supertuxkart

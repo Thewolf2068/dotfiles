@@ -3,7 +3,10 @@
 
   programs.nixcord = {
     enable = true;
-    discord.equicord.enable = true;
+    discord.electron = {
+      enable = true;
+      clientMod = "equicord";
+    };
     quickCss = ''
       @import url("https://croissantdunord.github.io/discord-adblock/adblock.css");
       @import url("https://croissantdunord.github.io/discord-adblock/adblock-extras.css");

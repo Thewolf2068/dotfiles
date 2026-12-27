@@ -17,6 +17,7 @@
       ../../modules/system/ollama.nix
       ../../modules/system/appimage.nix
       ../../modules/system/cachyos-eac.nix
+      ../../modules/system/deadlock-ingest.nix
   ];
 
 

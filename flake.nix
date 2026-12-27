@@ -23,11 +23,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    umbriel = {
-      url = "github:noctalia-dev/umbriel";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
 
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
@@ -58,9 +53,10 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak/";
 
     cachyos.url = "github:xddxdd/nix-cachyos-kernel";
+    deadlock-api-ingest.url = "github:deadlock-api/deadlock-api-ingest";
   };
 
-  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, nix-flatpak, cachyos, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, catppuccin, zen-browser, spicetify-nix, nvf, nur, jovian, nix-craftapps, nix-flatpak, cachyos, deadlock-api-ingest, ... }@inputs:
     let
       mkHost = hostname:
         nixpkgs.lib.nixosSystem {
@@ -73,6 +69,7 @@
             jovian.nixosModules.default
             cachyos.nixosModules.cachyos-eac
             cachyos.nixosModules.epic-eac
+            deadlock-api-ingest.nixosModules.default
             {
               nixpkgs.overlays = [
                 cachyos.overlays.pinned

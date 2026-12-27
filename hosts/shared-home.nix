@@ -27,7 +27,6 @@
     ../modules/home/shared/gaming.nix
     ../modules/home/shared/zellij.nix
     ../modules/home/shared/emacs.nix
-    ../modules/home/shared/umbriel.nix
     ../modules/home/shared/craftapps.nix
     ../modules/home/shared/flatpak.nix
     ../modules/home/shared/hyprland.nix
