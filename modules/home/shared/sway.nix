@@ -20,6 +20,8 @@ let
   };
 
   wmScript = "${workspaceManager}/bin/workspace-manager";
+
+  laptop =  "eDP-1";
 in
 {
   wayland.windowManager.sway = {
@@ -181,6 +183,21 @@ in
           disable = "";
         };
       };
+
+      bindswitches = {
+        "lid:on" = {
+          reload = true;
+          locked = true;
+          action = "output ${laptop} disable";
+        };
+        "lid:off" = {
+          reload = true;
+          locked = true;
+          action = "output ${laptop} enable";
+        };
+      };
+
+      
 
       window = {
         titlebar = false;

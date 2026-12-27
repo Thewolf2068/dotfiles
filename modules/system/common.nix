@@ -32,4 +32,6 @@
   programs.gnome-disks.enable = true;
   services.udisks2.enable = true;
 
+    # config.system.build.ociImage = true;
+    programs.fuse.enable = true;
 }

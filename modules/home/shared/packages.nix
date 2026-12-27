@@ -51,6 +51,7 @@
     rclone
     anydesk
     calibre
+    hfsprogs
 
     # Gaming
     supertuxkart
